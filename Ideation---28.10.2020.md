@@ -44,7 +44,7 @@ General Requirements:
 ## Interaction
 The interaction should be done simply by playing the real piano. The user plays the piano with his real hands. Over the piano will be augmented reality hints displayed as bars with different length and color, that will indicate which note should be played next and for how long. Visually it should look like the hints will overlay the piano keys and “fly in” from the front of the keys. As soon as the bar reaches the key, the key gets highlighted - The key should then be played by the trainee as long as the bar flows into it. During this event the bar shrinks. If the Trainee misses the note, the HoloLens will visually show that the note is missed. (Additionally, it could play an error audio sound.)
 
-![](https://embedwistia-a.akamaihd.net/deliveries/1365ee8c77f9308beb85f926037ab12bc241145f.webp?image_crop_resized=1280x720)
+![](https://i.ytimg.com/vi/hFfuMMNlByc/maxresdefault.jpg)
 ![](https://i.pinimg.com/originals/85/a8/8a/85a88aa2e8aed1bffcba836830935e09.jpg)
  
 ## Educational wise, the trainee should have the following possibilities:
