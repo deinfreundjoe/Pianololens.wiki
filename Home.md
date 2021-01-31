@@ -1,10 +1,9 @@
 Welcome to the Pianololens wiki!
 
-We store all our code on github. Our concept screens are accessible by following this link: 
+We store all our code on github. Our final documentation is accessible by following one of the two links: 
 
-https://drive.google.com/drive/folders/1cV_u7DfY7ziZ1RkggP2HfAidhNjlFxX-?usp=sharing 
+https://drive.google.com/drive/folders/1VsbY4ffQPh6JR10u320Abk7V3J9qWB59?usp=sharing
 
 or here: 
 
-https://we.tl/t-4FRMukJJb2 
-
+https://we.tl/t-P6LDuASlgh
